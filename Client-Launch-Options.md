@@ -1,5 +1,6 @@
-### Intended for use with low shader and low memory pool settings
+### Low shader and pool
 ```php
+// Intended for use with low shader and low memory pool settings
 +mat_phong 1                     // Re-enables phong shading (disabled by low shader settings).
 +mat_bumpmap 1                   // Re-enables normal mapping (disabled by low shader settings).
 +mat_fastspecular 0              // Disables "quick and dirty" specular rendering.
