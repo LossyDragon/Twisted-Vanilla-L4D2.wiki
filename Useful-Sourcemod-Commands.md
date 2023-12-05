@@ -66,8 +66,6 @@ sm_weapon_spawn_pos     // Displays a menu to adjust the weapon origin your cros
 sm_weapon_spawn_rot     // Rotate weapon. Usage: sm_weapon_spawn_rot {x|y|z|} {degree} 
 ```
 
-## 
-
 ## SourceMod
 ```php
 sm plugins reloa   // TODO comment
