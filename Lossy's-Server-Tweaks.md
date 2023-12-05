@@ -1,3 +1,5 @@
+These either tweaks or how-to's for Lossy's Server [US|CST]. This list may grow and change as ideas are explored.
+
 ## Synchronize Weapon Values
 1. Edit any weapon values in `server.cfg`
 2. Edit any weapon values in `l4d2_nav_loot_spawner.cfg`
