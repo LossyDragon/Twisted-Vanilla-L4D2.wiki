@@ -1,6 +1,8 @@
 
 ***
 **These either tweaks or how-to's for Lossy's Server [US|CST]. This list may grow and change as ideas are explored.**
+<br><br>
+**These may or may not be live on the server**
 ***
 
 ## Server.cfg
