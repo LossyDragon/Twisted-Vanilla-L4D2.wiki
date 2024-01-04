@@ -79,6 +79,6 @@ sm_weapon_spawn_rot     // Rotate weapon. Usage: sm_weapon_spawn_rot {x|y|z|} {d
 
 ## SourceMod
 ```php
-sm plugins reloa   // TODO comment
-sm plugins refres  // TODO comment
+sm plugins reload   // TODO comment
+sm plugins refresh  // TODO comment
 ```
